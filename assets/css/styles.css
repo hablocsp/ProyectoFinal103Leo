@@ -1,0 +1,30 @@
+.BttHov:hover {
+  transition: 2s;
+}
+
+.haww:hover {
+  transition: 2s;
+  background-color: var(--bs-primary);
+}
+
+@media (min-width: 1200px) {
+  .btn {
+  }
+}
+
+.oww:hover {
+  color: var(--bs-primary);
+}
+
+.btnhover {
+}
+
+.hellnh:hover {
+  transition: 2s;
+}
+
+.itemColumnav:hover {
+  border-style: solid;
+  border-color: var(--bs-light);
+}
+
